@@ -1,6 +1,7 @@
 # HopShop
 
-**HopShop** is an e-commerce website that sells medicines, groceries, home accessories, and even clothes. It provides a seamless shopping experience with features for displaying items, purchasing, and managing orders through a comprehensive dashboard. Built using React and Next.js for the frontend and Next.js, Supabase, and Clerk for the backend, it integrates modern UI components and libraries like Shadcn to enhance user experience.
+**HopShop** is a modern e-commerce website offering medicines, groceries, home accessories, and clothing. It delivers a seamless shopping experience with intuitive product browsing, secure purchasing, and a comprehensive order management dashboard. Built using **React** and **Next.js** for the frontend and **Next.js**, **Supabase**, and **Clerk** for the backend, it incorporates modern UI components and libraries like **Shadcn** to provide a responsive, performant, and user-friendly interface.
+
 
 ![HopShop Screenshot](hop1.png)
 
